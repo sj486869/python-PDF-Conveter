@@ -1,0 +1,10 @@
+
+---
+
+# 📦 requirements.txt
+
+```txt
+img2pdf
+pillow
+pypdf
+pdf2image
